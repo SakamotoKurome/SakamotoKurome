@@ -28,6 +28,6 @@ Here are some ideas to get you started:
 
 📕 &nbsp;**Latest Blog Posts**
 <!-- BLOG-POST-LIST:START -->
-- [Di Shi Zhi Hui](https://blog.xn-xw.com/posts/dishizhihui/)
-- [CSS教程](https://blog.xn-xw.com/posts/css/)
+- [HUI AN](https://blog.hillchime.xyz/posts/work-diary/)
+- [FEI SAI KE JI](https://blog.hillchime.xyz/posts/physee/)
 <!-- BLOG-POST-LIST:END -->
